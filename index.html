@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Germán Fritsch | Power BI & Data Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Language button -->
+    <button id="lang-toggle" class="lang-toggle">
+        <svg class="globe" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"></path>
+        </svg>
+        <span id="lang-label">ES</span>
+    </button>
+
+    <!-- Top bar: appears when scrolling down -->
+    <nav class="topbar" id="topbar">
+        <img src="img/profile.webp" alt="">
+        <span>Germán Fritsch</span>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero" id="hero">
+        <img class="profile" src="img/profile.webp" alt="Germán Fritsch">
+        <div class="hero-text">
+            <p class="kicker">Business Intelligence</p>
+            <h1>Germán Fritsch</h1>
+            <p class="tagline">
+                <span class="en">Power BI dashboards and automated reporting, built on solid data models.</span>
+                <span class="es">Tableros de Power BI y reportes automatizados, construidos sobre modelos de datos
+                    sólidos.</span>
+            </p>
+            <div class="chips">
+                <span>Power BI</span><span>DAX</span><span>SQL</span><span>R</span><span>Python</span>
+            </div>
+            <div class="availability">
+                <span class="dot"></span>
+                <span class="en">Open to <strong>full-time roles</strong> (on-site, hybrid or remote) and <strong>freelance
+                        projects</strong>.</span>
+                <span class="es">Disponible para <strong>empleo full-time</strong> (presencial, híbrido o remoto) y
+                    <strong>proyectos freelance</strong>.</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Projects -->
+    <main class="projects">
+        <h2>
+            <span class="en">Projects</span>
+            <span class="es">Proyectos</span>
+        </h2>
+
+        <!-- 1. Purity -->
+        <article class="card">
+            <div class="media">
+                <a href="img/purity/sales.webp" target="_blank"><img src="img/purity/sales.webp"
+                        alt="Sales dashboard"></a>
+                <div class="thumbs">
+                    <a href="img/purity/pending-invoicing.webp" target="_blank"><img
+                            src="img/purity/pending-invoicing.webp" alt="Pending invoicing"></a>
+                    <a href="img/purity/receivables.webp" target="_blank"><img src="img/purity/receivables.webp"
+                            alt="Receivables"></a>
+                </div>
+            </div>
+            <div class="card-body">
+                <h3>
+                    <span class="en">Accounts Receivable & Billing Dashboard</span>
+                    <span class="es">Tablero de facturación y cobranzas</span>
+                </h3>
+                <p class="en">Built for a real client, a building maintenance company that bills in installments. I
+                    mapped 200+ undocumented tables in its SQL Server ERP to track orders pending invoicing, real
+                    balances by installment and debt aging. The live report refreshes 8 times a day.</p>
+                <p class="es">Desarrollado para un cliente real, una empresa de mantenimiento de edificios que factura
+                    en cuotas. Relevé más de 200 tablas sin documentar de su ERP en SQL Server para seguir pedidos
+                    pendientes de facturar, saldos reales por cuota y deuda por antigüedad. El informe en producción se
+                    actualiza 8 veces por día.</p>
+                <div class="tags"><span>Power BI</span><span>SQL Server</span><span>DAX</span></div>
+                <a class="btn" href="https://youtu.be/PWuiT8W6Wck" target="_blank">
+                    <span class="en">Watch demo →</span><span class="es">Ver demo →</span>
+                </a>
+            </div>
+        </article>
+
+        <!-- 2. Rebates -->
+        <article class="card">
+            <div class="media">
+                <a href="img/rebates/summary.webp" target="_blank"><img src="img/rebates/summary.webp"
+                        alt="Rebate audit summary"></a>
+                <div class="thumbs">
+                    <a href="img/rebates/line-detail.webp" target="_blank"><img src="img/rebates/line-detail.webp"
+                            alt="Flagged lines detail"></a>
+                </div>
+            </div>
+            <div class="card-body">
+                <h3>
+                    <span class="en">Supplier Rebate Audit</span>
+                    <span class="es">Auditoría de rebates de proveedores</span>
+                </h3>
+                <p class="en">Practice case for a tire distributor. I recalculated H1 2026 rebates line by line, found a
+                    $1,171.70 gap against the ERP, traced it to five root causes and built a report that flags and
+                    classifies differences with a single refresh.</p>
+                <p class="es">Caso práctico para un distribuidor de neumáticos. Recalculé línea por línea los rebates
+                    del primer semestre de 2026, encontré una diferencia de USD 1.171,70 contra el ERP, identifiqué
+                    cinco causas y armé un reporte que marca y clasifica las diferencias con solo actualizarlo.</p>
+                <div class="tags"><span>Power BI</span><span>Excel</span><span>Reconciliation</span></div>
+                <a class="btn" href="https://youtu.be/os9R9KhWiPk" target="_blank">
+                    <span class="en">Watch demo →</span><span class="es">Ver demo →</span>
+                </a>
+            </div>
+        </article>
+
+        <!-- 3. Budget -->
+        <article class="card">
+            <div class="media">
+                <a href="img/budget/monthly-execution.webp" target="_blank"><img src="img/budget/monthly-execution.webp"
+                        alt="Monthly budget execution"></a>
+                <div class="thumbs">
+                    <a href="img/budget/execution-by-area.webp" target="_blank"><img
+                            src="img/budget/execution-by-area.webp" alt="Execution by area"></a>
+                    <a href="img/budget/budget-overview.webp" target="_blank"><img src="img/budget/budget-overview.webp"
+                            alt="Budget overview"></a>
+                </div>
+            </div>
+            <div class="card-body">
+                <h3>
+                    <span class="en">Payroll Budget Dashboard</span>
+                    <span class="es">Tablero de presupuesto de personal</span>
+                </h3>
+                <p class="en">Developed in a hands-on Power BI training I delivered to a real company's team, who kept
+                    improving it on their own. Connected directly to SQL Server, it compares budgeted vs. actual payroll
+                    costs monthly across 20 departments and three employee groups.</p>
+                <p class="es">Desarrollado en una capacitación práctica de Power BI que dicté al equipo de una empresa
+                    real, que después siguió mejorándolo por su cuenta. Conectado directamente a SQL Server, compara mes
+                    a mes el costo de personal presupuestado y real en 20 áreas y tres grupos de empleados.</p>
+                <div class="tags"><span>Power BI</span><span>SQL Server</span><span>Training</span></div>
+                <a class="btn" href="https://youtu.be/fQg1byaAXk0" target="_blank">
+                    <span class="en">Watch demo →</span><span class="es">Ver demo →</span>
+                </a>
+            </div>
+        </article>
+
+        <!-- 4. Elections -->
+        <article class="card">
+            <div class="media">
+                <a href="img/elections/map-results.webp" target="_blank"><img src="img/elections/map-results.webp"
+                        alt="Election results map"></a>
+                <div class="thumbs">
+                    <a href="img/elections/home.webp" target="_blank"><img src="img/elections/home.webp"
+                            alt="Report home page"></a>
+                    <a href="img/elections/map-changes.webp" target="_blank"><img src="img/elections/map-changes.webp"
+                            alt="Map of changes"></a>
+                </div>
+            </div>
+            <div class="card-body">
+                <h3>
+                    <span class="en">Buenos Aires Elections 2025</span>
+                    <span class="es">Elecciones Buenos Aires 2025</span>
+                </h3>
+                <p class="en">Interactive report on the 2025 legislative elections across the 135 municipalities of
+                    Buenos Aires Province, developed with my team at the Ministry of Habitat. It includes interactive
+                    maps and complex DAX measures to estimate split-ticket voting.</p>
+                <p class="es">Reporte interactivo de las elecciones legislativas 2025 en los 135 municipios de la
+                    Provincia de Buenos Aires, desarrollado con mi equipo en el Ministerio de Hábitat. Incluye mapas
+                    interactivos y medidas DAX complejas para estimar el corte de boleta.</p>
+                <div class="tags"><span>Power BI</span><span>DAX</span><span>Maps</span></div>
+                <a class="btn" href="https://lnkd.in/dSDVci7s" target="_blank">
+                    <span class="en">Open live report →</span><span class="es">Abrir reporte en vivo →</span>
+                </a>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Contact -->
+    <footer class="contact">
+        <h2>
+            <span class="en">Let's work together</span>
+            <span class="es">Trabajemos juntos</span>
+        </h2>
+        <p class="en">Based in La Plata, Buenos Aires, Argentina (GMT-3).</p>
+        <p class="es">Vivo en La Plata, Buenos Aires, Argentina (GMT-3).</p>
+        <a href="https://www.linkedin.com/in/germán-ariel-fritsch-b416b2139" target="_blank">LinkedIn</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
